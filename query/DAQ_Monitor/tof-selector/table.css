@@ -1,0 +1,35 @@
+.tof-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+  padding: 12px;
+}
+
+.tof-segment {
+  border-radius: 8px;
+  padding: 18px 8px;
+  text-align: center;
+  border: 1px solid transparent;
+}
+
+.segment-on {
+  background: #193a32;
+  boarder-color: #285445;
+  color: #86efac;
+}
+
+.segment-off {
+  background: 222c3a;
+  color: #94a3b8;
+}
+
+.segment-number {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.segment-state {
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 6px;
+}

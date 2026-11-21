@@ -1,0 +1,39 @@
+<div class="trigger-panel">
+<div class="trigger-title-bar">
+<div class="trigger-title">
+Trigger Configuration
+</div>
+
+<div class="parameter-file">
+<span class="parameter-label">
+PARAMETER FILE
+</span>
+<span class="parameter-value">
+{{data.[0].parameter_file}}
+</span>
+</div>
+</div>
+
+<div class="trigger-table">
+<div class="trigger-header">
+<div>TRG</div>
+<div>STATUS</div>
+<div>PRESC</div>
+<div>GATE</div>
+<div>BEAM CONDITION</div>
+<div>SCAT CONDITION</div>
+</div>
+
+{{#each data}}
+
+<div class="trigger-row {{status_class}}">
+<div class="trigger-name">{{trigger}}</div>
+<div class="trigger-status">{{enabled}}</div>
+<div>{{prescale}}</div>
+<div>{{gate}}</div>
+<div class="condition">{{beam_condition}}</div>
+<div class="condition">{{scat_condition}}</div>
+</div>
+{{/each}}
+</div>
+</div>

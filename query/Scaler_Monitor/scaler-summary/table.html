@@ -1,0 +1,75 @@
+<div class="daq-monitor">
+  <header class="daq-header">
+    <div class="daq-header-left">
+      <div class="daq-eyebrow">
+	EXPERIMENT CONTROL / SCALER ANALYTICS
+      </div>
+      <h2> RUN SCALER SUMMARY </h2>
+      <p> Integrated scaler counts for the selected run</p>
+    </div>
+
+    <div class="daq-status">
+      <span class="daq-status-dot"></span>
+      RUN DATA
+    </div>
+
+    <div class="daq-info">
+    <div class="daq-info-card">
+      <div class="daq-info-label"> RUN NUBER</div>
+      <div class="daq-info-value">
+	{{data.[0].run_number}}
+      </div>
+    </div>
+
+    <div class="daq-info-card">
+      <div class="daq-info-label"> DURATION</div>
+      <div class="daq-info-value daq-duration">
+	{{data.[0].duration_seconds}}
+	<span class="daq-info-unit">sec</span>
+      </div>
+    </div>
+
+  </header>
+
+  <section class="daq-grid">
+    <div class="daq-column">
+      {{#each data}}
+      {{#if name_1}}
+      <div class="daq-cell">
+	<span class="daq-name">{{name_1}}</span>
+	<span class="daq-count">{{count_1}}</span>
+      </div>
+      {{/if}}
+      {{/each}}
+    </div>
+
+    <div class="daq-column">
+      {{#each data}}
+      {{#if name_2}}
+      <div class="daq-cell">
+	<span class="daq-name">{{name_2}}</span>
+	<span class="daq-count">{{count_2}}</span>
+      </div>
+      {{/if}}
+      {{/each}}
+    </div>
+
+    <div class="daq-column">
+      {{#each data}}
+      {{#if name_3}}
+      <div class="daq-cell">
+	<span class="daq-name">{{name_3}}</span>
+	<span class="daq-count">{{count_3}}</span>
+      </div>
+      {{/if}}
+      {{/each}}
+    </div>
+
+  </section>
+
+  <footer class="daq-footer">
+    <span>DAQ SCALER INTEGRATION</span>
+    <span>TOTAL COUNTS / RUN</span>
+  </footer>
+
+</div>

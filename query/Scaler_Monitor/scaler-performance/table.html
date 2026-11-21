@@ -1,0 +1,98 @@
+<div class="daq-metrics">
+  <header class="metrics-header">
+    <div class="metrics-eyebrow">DAQ MONITORING / RUN METRICS</div>
+    <h2>DAQ PERFORMANCE</h2>
+    <p>Run-integrated efficiency &amp; beam statistics</p>
+  </header>
+
+  <section class="metrics-section">
+    <h3>DAQ EFFICIENCY</h3>
+
+    <div class="metrics-grid efficiency-grid">
+      <div class="metric-card">
+	<div class="metric-label">LiveTime / RealTime</div>
+	<div class="metric-value accent">{{livetime_realtime}}<span class="metric-unit">%</span></div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">L1Acc / L1Req</div>
+	<div class="metric-value accent">{{l1acc_l1req}}<span class="metric-unit">%</span></div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">L2Acc / L1Acc</div>
+	<div class="metric-value accent">{{l2acc_l1acc}}<span class="metric-unit">%</span></div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">Event number</div>
+	<div class="metric-value accent">{{entries}}<span class="metric-unit">%</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="metrics-section">
+    <h3>BEAM RATIOS</h3>
+
+    <div class="metrics-grid beam-grid">
+      <div class="metric-card">
+	<div class="metric-label">Beam / TM</div>
+	<div class="metric-value">{{beam_tm}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">KBeam / TM</div>
+	<div class="metric-value">{{kbeam_tm}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">PiBeam / TM</div>
+	<div class="metric-value">{{pibeam_tm}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">L1Req / Beam</div>
+	<div class="metric-value">{{l1req_beam}}</div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <section class="metrics-section">
+    <h3>COUNTES PER SPILL</h3>
+
+    <div class="metrics-grid spill-grid">
+      <div class="metric-card">
+	<div class="metric-label">Beam / Spill</div>
+	<div class="metric-value">{{beam_spill}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">KBeam / Spill</div>
+	<div class="metric-value">{{kbeam_spill}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">PiBeam / Spill</div>
+	<div class="metric-value">{{pibeam_spill}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">L1Req / Spill</div>
+	<div class="metric-value">{{l1req_spill}}</div>
+      </div>
+
+      <div class="metric-card">
+	<div class="metric-label">L2Acc / Spill</div>
+	<div class="metric-value">{{l2acc_spill}}</div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="metrics-footer">
+    Ratios calculated from run-integrated scaler counts
+  </footer>
+</div>

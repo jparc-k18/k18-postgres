@@ -1,0 +1,260 @@
+/* ==========================================
+   DAQ SCALER MONITOR
+   Business Text - Complete CSS
+   ========================================== */
+
+/* --- Main container --- */
+
+.daq-monitor {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  box-sizing: border-box;
+
+  background: #14212b;
+  color: #f2f7fa;
+  border-radius: 12px;
+
+  padding: 20px;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+
+.daq-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  gap: 24px;
+  padding: 0 0 20px 0;
+  margin-bottom: 20px;
+
+  box-sizing: border-box;
+  border-bottom: 1px solid #355363;
+}
+
+/* --- Left side --- */
+
+.daq-header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.daq-eyebrow,
+.daq-status {
+  color: #58d7be;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.daq-header h2,
+.daq-header-left h2 {
+  color: #f2f7fa;
+  font-size: 24px;
+  font-weight: 750;
+  line-height: 1.2;
+
+  margin: 0 0 8px 0;
+  padding: 0;
+}
+
+.daq-header p,
+.daq-header-left p {
+  color: #91acba;
+  font-size: 12px;
+  line-height: 1.5;
+
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Right side: Run Number / Duration --- */
+
+.daq-run-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: stretch;
+
+  flex: 0 0 auto;
+  gap: 12px;
+}
+
+.daq-info-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-width: 155px;
+  padding: 14px 20px;
+
+  background: #203644;
+  border: 1px solid #355363;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+}
+
+.daq-info-label {
+  color: #91acba;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  margin-bottom: 8px;
+}
+
+.daq-info-value {
+  color: #f2f7fa;
+  font-size: 34px;
+  font-weight: 750;
+  line-height: 1.2;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.daq-duration {
+  color: #58d7be;
+}
+
+.daq-info-unit {
+  color: #91acba;
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+/* ==========================================
+   SCALER SUMMARY - 3 COLUMNS
+   ========================================== */
+
+.daq-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.daq-column {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+
+  gap: 4px;
+}
+
+/* --- Individual scaler row --- */
+
+.daq-cell {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+
+  min-width: 0;
+  min-height: 28px;
+  gap: 10px;
+  padding: 6px 10px;
+
+  background: #203340;
+  border: 1px solid #2b4351;
+  border-radius: 5px;
+
+  box-sizing: border-box;
+}
+
+.daq-cell:nth-child(even) {
+  background: #263a48;
+}
+
+.daq-name {
+  flex: 1 1 auto;
+  min-width: 0;
+
+  color: #b7cbd7;
+  font-size: 12px;
+  font-weight: 500;
+
+  overflow-wrap: anywhere;
+}
+
+.daq-count {
+  flex: 0 0 auto;
+
+  color: #f2f7fa;
+  font-size: 12px;
+  font-weight: 650;
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Hover --- */
+
+.daq-cell:hover {
+  background: #304c5b;
+  border-color: #58d7be;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.daq-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+
+  border-top: 1px solid #355363;
+
+  color: #91acba;
+  font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE
+   Keep 3 scaler columns
+   ========================================== */
+
+@media (max-width: 850px) {
+  .daq-header {
+    flex-wrap: wrap;
+  }
+
+  .daq-header-left {
+    flex-basis: 100%;
+  }
+
+  .daq-run-info {
+    justify-content: flex-start;
+  }
+
+  .daq-info-card {
+    min-width: 130px;
+  }
+
+  .daq-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,147 @@
+.daq-metrics {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 22px;
+
+  background: #14212b;
+  color: #f2f7fa;
+  border-radius: 12px;
+
+  font-family: Inter, Arial, sans-serif;
+}
+
+.metrics-header {
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #355363;
+}
+
+.metrics-eyebrow {
+  color: #58d7be;
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.8px;
+  margin-bottom: 8px;
+}
+
+.metrics-header h2 {
+  color: #f2f7fa;
+  font-size: 25px;
+  font-weight: 750;
+  line-height: 1.2;
+  margin: 0 0 8px 0;
+}
+
+.metrics-header p {
+  color: #91acba;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin: 0 0 12px 0;
+}
+
+.metrics-section {
+  margin-bottom: 26px;
+}
+
+.metrics-section h3 {
+  color: #91acba;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  margin: 0 0 12px 0;
+}
+
+.metrics-grid {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+}
+
+.efficiency-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.beam-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.spill-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 95px;
+  padding: 16px 18px;
+
+  background: #203644;
+  border: 1px solid #355363;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+  transition: backgound 0.15s, border-color 0.15s;
+}
+
+.metric-card:hover {
+  background: #294655;
+  border-color: #58d7be;
+}
+
+.metric-label {
+  color: #a7c0cc;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.metric-value {
+  color: #f2f7fa;
+  font-size: clamp(20px, 2.5vw, 34px);
+  font-weight: 750;
+  line-height: 1.2;
+
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.metric-value.accent {
+  color: #58d7be;
+}
+
+.metric-unit {
+  color: #91acba;
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+.metrics-footer {
+  margin-top: 8px;
+  padding-top: 14px;
+
+  border-top: 1px solid #355363;
+  color: #91acba;
+  font-size: 11px;
+}
+
+@media (max-width: 800px) {
+  .beam-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .efficiency-grid,
+  .spill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

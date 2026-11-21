@@ -59,10 +59,10 @@ class AIR:
 
 devices = [
 
-  AIR('http://192.168.30.31/current.inc'),#BH1 rack
-  AIR('http://192.168.30.33/current.inc'),#S2S Q1
+  # AIR('http://192.168.30.31/current.inc'),#BH1 rack
+  # AIR('http://192.168.30.33/current.inc'),#S2S Q1
   AIR('http://192.168.30.34/current.inc'),#hbxx rack
-  AIR('http://192.168.30.37/current.inc')#TRG rack
+#  AIR('http://192.168.30.37/current.inc')#TRG rack
 
 ]
 

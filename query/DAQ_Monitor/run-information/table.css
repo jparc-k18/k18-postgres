@@ -1,0 +1,46 @@
+.run-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 8px;
+}
+
+.time-card,
+.comment-card {
+  background: #172232;
+  border: 1px solid #293548;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.info-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #94a3b8;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.time-value {
+  font-size: 30px;
+  font-weight: 700;
+  color: #f1f5f9;
+  font-variant-numeric: tabular-nums;
+}
+
+.date-value {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-top: 1 / -1;
+}
+
+.comment-card {
+  grid-column: 1 / -1;
+}
+
+.comment-value {
+  font-size: 24px;
+  font-weight: 500;
+  color: #f1f5f9;
+  overflow-wrap: anywhere;
+}
