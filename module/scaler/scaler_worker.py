@@ -34,7 +34,7 @@ def discover_jobs(conn, experiment, group, limit):
       JOIN daq_log_groups g
       ON g.group_id = r.group_id
       WHERE e.experiment_code = %s
-      AND g.group_type = %s
+      AND g.group_name = %s
       AND r.stop_at IS NOT NULL
       AND r.run_number > %s
       ON CONFLICT (run_id) DO NOTHING
@@ -58,7 +58,7 @@ def claim_job(conn, experiment, group):
       ON g.group_id = r.group_id
       WHERE j.status = 'pending'
       AND e.experiment_code = %s
-      AND g.group_type = %s
+      AND g.group_name = %s
       ORDER BY j.run_id
       FOR UPDATE SKIP LOCKED
       LIMIT 1
@@ -235,7 +235,7 @@ def claim_specific_job(conn, experiment, group, run_number):
 
       WHERE j.status = 'pending'
       AND e.experiment_code = %s
-      AND g.group_type = %s
+      AND g.group_name = %s
       AND r.run_number = %s
 
       FOR UPDATE OF j SKIP LOCKED
@@ -272,7 +272,7 @@ def reset_specific_job(conn,experiment, group, runnum):
       JOIN daq_log_groups g
       ON g.group_id = r.group_id
       WHERE e.experiment_code = %s
-      AND g.group_type = %s
+      AND g.group_name = %s
       AND r.run_number = %s
 
       ON CONFLICT (run_id)
@@ -297,7 +297,7 @@ def main():
   )
   parser.add_argument(
     "--group",required=True,
-    help="DAQ group name (e.g. bench)"
+    help="DAQ group name (e.g. e63_bench)"
   )
   parser.add_argument(
     "--run",
@@ -316,7 +316,7 @@ def main():
   limit = args.limit
 
   data_dir = (
-    Path("/misc/raid") / f"{experiment.lower()}_{group}"
+    Path("/misc/raid") / f"{group}"
   )
 
   logging.info(
