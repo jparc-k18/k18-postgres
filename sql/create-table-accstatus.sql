@@ -1,0 +1,20 @@
+CREATE TABLE epics.acc_status (
+       timestamp	      TIMESTAMPTZ PRIMARY KEY,
+       run_no		      INTEGER,
+       shot_no		      INTEGER,
+       mr_cycle		      DOUBLE PRECISION,
+       mr_power		      DOUBLE PRECISION,
+       dcct_mr_power	      DOUBLE PRECISION,
+       opr_mode		      TEXT,
+       mr_p3_intensity	      DOUBLE PRECISION,
+       syim_power	      DOUBLE PRECISION,
+       syim_intensity	      DOUBLE PRECISION,
+       bdmpim_intensity	      DOUBLE PRECISION,
+       duty		      DOUBLE PRECISION,
+       extraction_efficiency  DOUBLE PRECISION,
+       spill_length	      DOUBLE PRECISION,
+       t1in_mean_x	      DOUBLE PRECISION,
+       t1in_mean_y	      DOUBLE PRECISION,
+       t1in_sigma_x	      DOUBLE PRECISION,
+       t1in_sigma_y	      DOUBLE PRECISION
+);

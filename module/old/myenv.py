@@ -5,7 +5,7 @@ db_config = {
   'host': 'localhost',
   'port': 5432,
   'dbname': 'k18db',
-  'user': 'sks',
+  'user': 'sks'
   'password': 'beamtime'
   }
 
