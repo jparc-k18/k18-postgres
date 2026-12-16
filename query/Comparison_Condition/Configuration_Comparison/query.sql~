@@ -1,0 +1,15 @@
+WITH selected_runs AS (
+
+     SELECT
+	a.start_at AS start_a,
+	a.stop_at AS stop_a,
+
+	b.start_at AS start_b,
+	b.stop_at AS stop_b,
+
+	a.start_at + INTERVAL '10 seconds' AS target_a,
+
+	b.start_at + INTERVAL '10 seconds' AS target_b
+
+
+),

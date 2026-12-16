@@ -1,0 +1,18 @@
+SELECT
+	a.run_number AS run_a,
+	b.run_number AS run_b,
+
+	ea.experiment_code AS experiment_a,
+	ab.experiment_code AS experiment_b,
+
+	ga.group_name AS group_a,
+	gb.group_name AS group_b,
+
+	TO_CHAR(
+		a.start_at AT TIME ZONE 'Asia/Tokyo',
+		'YYYY-MM-DD HH24:MI:SS'
+	) AS start_at,
+
+	TO_CHAR(
+		b.start_at AT TIME ZONE 'Asia/Tokyo'
+	)

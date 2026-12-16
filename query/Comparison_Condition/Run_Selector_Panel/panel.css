@@ -1,0 +1,221 @@
+.rc-selector {
+    font-family: system-ui, sans-serif;
+    color: #e2e8f0;
+    padding: 20px;
+
+    --rc-blue: #79b8ff;
+    --rc-green: #63d8bc;
+    --rc-border: #35445c;
+    --rc-muted: #91a4be;
+}
+
+/* =========================
+   Heading
+   ========================= */
+
+.rc-heading {
+    margin-bottom: 24px;
+}
+
+.rc-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #7892b4;
+}
+
+.rc-title {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 6px;
+}
+
+.rc-description {
+    color: #8191a8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* =========================
+   Card layout
+   ========================= */
+
+.rc-selector-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.rc-selector-card {
+    background: linear-gradient(
+        145deg, #1c2738, #151d2a
+    );
+
+    border: 1px solid var(--rc-border);
+    border-radius: 12px;
+    padding: 24px;
+    min-width: 0;
+}
+
+.rc-selector-card.reference {
+    border-top: 3px solid var(--rc-blue);
+}
+
+.rc-selector-card.comparison {
+    border-top: 3px solid var(--rc-green);
+}
+
+.rc-card-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+}
+
+.reference .rc-card-label {
+    color: var(--rc-blue);
+}
+
+.comparison .rc-card-label {
+    color: var(--rc-green);
+}
+
+/* =========================
+   Labels
+   ========================= */
+
+.rc-selector-card label {
+    display: block;
+    color: var(--rc-muted);
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    margin-top: 14px;
+}
+
+/* =========================
+   Dropdown menus
+   ========================= */
+
+.rc-selector-card select {
+    width: 100%;
+    height: 40px;
+
+    background: #111925;
+    color: #e2e8f0;
+
+    border: 1px solid #3a4a61;
+    border-radius: 6px;
+
+    padding: 0 12px;
+    font-size: 14px;
+
+    box-sizing: border-box;
+    cursor: pointer;
+
+    transition: border-color 0.15s,
+                box-shadow 0.15s;
+}
+
+.rc-selector-card select:hover {
+    border-color: #7892b4;
+}
+
+.rc-selector-card select:focus {
+    outline: none;
+    border-color: var(--rc-blue);
+    box-shadow: 0 0 0 2px #5794f233;
+}
+
+.rc-selector-card select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.rc-selector-card option {
+    background: #19212e;
+    color: #e2e8f0;
+}
+
+/* =========================
+   Selected Run preview
+   ========================= */
+
+.rc-selected-run {
+    margin-top: 24px;
+    padding-top: 16px;
+
+    border-top: 1px solid var(--rc-border);
+
+    font-size: 20px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.reference .rc-selected-run {
+    color: var(--rc-blue);
+}
+
+.comparison .rc-selected-run {
+    color: var(--rc-green);
+}
+
+/* =========================
+   Compare button
+   ========================= */
+
+.rc-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.rc-action-description {
+    color: var(--rc-muted);
+    font-size: 12px;
+}
+
+#rc-compare-button {
+    background: #3976c6;
+    color: white;
+
+    border: 1px solid #5794f2;
+    border-radius: 7px;
+
+    padding: 12px 32px;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+#rc-compare-button:hover {
+    background: #5794f2;
+}
+
+#rc-compare-button:active {
+    background: #285b9c;
+}
+
+#rc-compare-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#rc-message {
+    color: #91a4be;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+    .rc-selector-grid {
+        grid-template-columns: 1fr;
+    }
+}

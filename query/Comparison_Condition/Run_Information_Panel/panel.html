@@ -1,0 +1,95 @@
+<div class="rc-information">
+
+  <div class="rc-info-heading">
+    ACTIVE COMPARISON
+  </div>
+
+  {{#each data}}
+
+  <div class="rc-info-grid">
+
+    <div class="rc-info-card reference">
+
+      <div class="rc-info-label">
+        REFERENCE
+      </div>
+
+      <div class="rc-info-experiment">
+        {{experiment_a}}
+      </div>
+
+      <div class="rc-info-run">
+        RUN {{run_a}}
+      </div>
+
+      <div class="rc-info-group">
+        {{group_a}}
+      </div>
+
+      <div class="rc-info-label">
+        DAQ START
+      </div>
+
+      <div class="rc-info-time">
+        {{start_a}}
+      </div>
+
+      <div class="rc-info-label">
+        SNAPSHOT TARGET
+      </div>
+
+      <div class="rc-info-time">
+        {{target_a}}
+      </div>
+
+      <div class="rc-info-comment">
+        {{comment_a}}
+      </div>
+
+    </div>
+
+    <div class="rc-info-card comparison">
+
+      <div class="rc-info-label">
+        COMPARISON
+      </div>
+
+      <div class="rc-info-experiment">
+        {{experiment_b}}
+      </div>
+
+      <div class="rc-info-run">
+        RUN {{run_b}}
+      </div>
+
+      <div class="rc-info-group">
+        {{group_b}}
+      </div>
+
+      <div class="rc-info-label">
+        DAQ START
+      </div>
+
+      <div class="rc-info-time">
+        {{start_b}}
+      </div>
+
+      <div class="rc-info-label">
+        SNAPSHOT TARGET
+      </div>
+
+      <div class="rc-info-time">
+        {{target_b}}
+      </div>
+
+      <div class="rc-info-comment">
+        {{comment_b}}
+      </div>
+
+    </div>
+
+  </div>
+
+  {{/each}}
+
+</div>

@@ -1,0 +1,89 @@
+<div class="rc-selector">
+
+  <div class="rc-heading">
+
+    <div class="rc-eyebrow">
+      J-PARC / K1.8 BEAM LINE
+    </div>
+
+    <div class="rc-title">
+      Run Comparison
+    </div>
+
+    <div class="rc-description">
+      Compare experimental beam line configurations
+    </div>
+
+  </div>
+
+  <div class="rc-selector-grid">
+
+    <!-- Reference Run -->
+
+    <div class="rc-selector-card reference">
+
+      <div class="rc-card-label">
+        01 / REFERENCE RUN
+      </div>
+
+      <label>Experiment</label>
+      <select id="rc-experiment-a"></select>
+
+      <label>DAQ Group</label>
+      <select id="rc-group-a"></select>
+
+      <label>Period</label>
+      <select id="rc-period-a"></select>
+
+      <label>Run Number</label>
+      <select id="rc-run-a"></select>
+
+      <div class="rc-selected-run" id="rc-preview-a">
+        No run selected
+      </div>
+
+    </div>
+
+    <!-- Comparison Run -->
+
+    <div class="rc-selector-card comparison">
+
+      <div class="rc-card-label">
+        02 / COMPARISON RUN
+      </div>
+
+      <label>Experiment</label>
+      <select id="rc-experiment-b"></select>
+
+      <label>DAQ Group</label>
+      <select id="rc-group-b"></select>
+
+      <label>Period</label>
+      <select id="rc-period-b"></select>
+
+      <label>Run Number</label>
+      <select id="rc-run-b"></select>
+
+      <div class="rc-selected-run" id="rc-preview-b">
+        No run selected
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="rc-actions">
+
+    <div class="rc-action-description">
+      Snapshot: DAQ Start + 10 sec
+    </div>
+
+    <button id="rc-compare-button">
+      Compare Runs
+    </button>
+
+  </div>
+
+  <div id="rc-message"></div>
+
+</div>

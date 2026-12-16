@@ -1,0 +1,84 @@
+.rc-information {
+    font-family: system-ui, sans-serif;
+    color: #e2e8f0;
+    padding: 16px;
+}
+
+.rc-info-heading {
+    color: #91a4be;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.rc-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.rc-info-card {
+    background: #19212e;
+    border: 1px solid #35445c;
+    border-radius: 10px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.rc-info-card.reference {
+    border-left: 3px solid #5794f2;
+}
+
+.rc-info-card.comparison {
+    border-left: 3px solid #50c8ae;
+}
+
+.rc-info-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #8191a8;
+    margin-top: 12px;
+}
+
+.rc-info-experiment {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.reference .rc-info-experiment {
+    color: #79b8ff;
+}
+
+.comparison .rc-info-experiment {
+    color: #63d8bc;
+}
+
+.rc-info-run {
+    font-size: 34px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.rc-info-group {
+    font-size: 13px;
+    color: #91a4be;
+    margin-bottom: 20px;
+}
+
+.rc-info-time {
+    font-family: monospace;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.rc-info-comment {
+    font-size: 13px;
+    color: #a8b7ca;
+    border-top: 1px solid #35445c;
+    padding-top: 12px;
+    margin-top: 16px;
+    overflow-wrap: anywhere;
+}

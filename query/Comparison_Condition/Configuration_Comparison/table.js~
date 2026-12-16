@@ -1,0 +1,71 @@
+const root = context.element.querySelector(".rc-results");
+
+const rows = context.data;
+
+const container = root.querySelector("#rc-comparison-tables");
+
+const differenceCheckbox = root.querySelector("rc-difference-only");
+
+const categories = [
+    {
+	key: "MAGNET",
+	title: "MAGNET / CSET"
+    },
+    {
+	key: "SLIT",
+	title: "SLIT / POSITION"
+    },
+    {
+	key: "ESS",
+	title: "ESS / VSET"
+    }
+];
+
+function createElement(tag, className="",text=""){
+
+    const element = document.createElement(tag);
+
+    element.className = className;
+    element.textContent = text;
+
+    return element;
+}
+
+function updateSummary() {
+
+    const matched = rows.filter(	
+	r => r.row_class === "matched"
+    ).length;
+
+    const changed = rows.filter(
+	r => r.row_class === "changed"
+    ).length;
+
+    const missing = rows.filter(
+	r => r.row_class === "missing"
+    ).length;
+
+    root.querySelector("#rc-total").textContent = rows.length;
+    root.querySelector("#rc-matched").textContent = matched;
+    root.querySelector("#rc-chenged").textContent = changed;
+    root.querySelector("#rc-missing").textContent = missing;
+        
+}
+
+function createTable(data, side) {
+
+    const sideClass = side === "a" ? "reference" : "comparison";
+    const sideTitle = side === "a" ? "REFERENCE RUN" : "COMPARISON RUN";
+    const valueKey = side === "a" ? "value_a" : "value_b";
+    const observedKey = side === "a" ? "observed_a" : "observed_b";
+
+    const card = createElement("div", `rc-table-card ${sideClass}`);
+    const title = createElement("div",`rc-table-title`,sideTitle);
+
+    card.appendChild(title);
+
+    const table = createElement("table","rc-table");
+
+    const thead = document.createElement("thead");
+    
+}

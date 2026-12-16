@@ -1,0 +1,302 @@
+.rc-results {
+    font-family: system-ui, sans-serif;
+    color: #e2e8f0;
+    padding: 16px;
+
+    --rc-blue: #79b8ff;
+    --rc-green: #63d8bc;
+    --rc-red: #ff9ca6;
+    --rc-yellow: #f4cf78;
+    --rc-border: #35445c;
+}
+
+/* =========================
+   Heading
+   ========================= */
+
+.rc-results-title {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.rc-results-subtitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #8191a8;
+    margin-top: 6px;
+}
+
+/* =========================
+   Summary cards
+   ========================= */
+
+.rc-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.rc-summary-card {
+    background: #19212e;
+    border: 1px solid var(--rc-border);
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+}
+
+.rc-summary-label {
+    color: #91a4be;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.rc-summary-value {
+    font-size: 32px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    margin-top: 6px;
+}
+
+.rc-summary-value.matched {
+    color: var(--rc-green);
+}
+
+.rc-summary-value.changed {
+    color: var(--rc-red);
+}
+
+.rc-summary-value.missing {
+    color: var(--rc-yellow);
+}
+
+/* =========================
+   Toolbar
+   ========================= */
+
+.rc-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 24px 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--rc-border);
+}
+
+.rc-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b5c4d8;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.rc-checkbox-label input {
+    accent-color: #5794f2;
+    width: 16px;
+    height: 16px;
+}
+
+.rc-legend {
+    display: flex;
+    gap: 16px;
+    font-size: 11px;
+}
+
+.rc-legend .matched {
+    color: var(--rc-green);
+}
+
+.rc-legend .changed {
+    color: var(--rc-red);
+}
+
+.rc-legend .missing {
+    color: var(--rc-yellow);
+}
+
+/* =========================
+   Category
+   ========================= */
+
+.rc-category {
+    margin-bottom: 32px;
+}
+
+.rc-category-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.rc-category-title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #9db9dc;
+}
+
+.rc-category-count {
+    font-size: 12px;
+    color: var(--rc-red);
+}
+
+/* =========================
+   Comparison tables
+   ========================= */
+
+.rc-table-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.rc-table-card {
+    background: #19212e;
+    border: 1px solid var(--rc-border);
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.rc-table-card.reference {
+    border-top: 3px solid #5794f2;
+}
+
+.rc-table-card.comparison {
+    border-top: 3px solid #50c8ae;
+}
+
+.rc-table-title {
+    background: #202c3d;
+    padding: 12px 16px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.reference .rc-table-title {
+    color: var(--rc-blue);
+}
+
+.comparison .rc-table-title {
+    color: var(--rc-green);
+}
+
+.rc-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.rc-table th {
+    background: #273448;
+    color: #9eb1cb;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+.rc-table th:nth-child(1) {
+    width: 35%;
+}
+
+.rc-table th:nth-child(2) {
+    width: 35%;
+}
+
+.rc-table th:nth-child(3) {
+    width: 30%;
+    text-align: right;
+}
+
+.rc-table td {
+    height: 34px;
+    padding: 6px 12px;
+    border-bottom: 1px solid #303b4d;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+}
+
+.rc-table td:first-child {
+    color: #91a4be;
+    font-size: 12px;
+}
+
+.rc-table .rc-value {
+    text-align: right;
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* =========================
+   Matched rows
+   ========================= */
+
+.rc-table tr.matched {
+    background: #19212e;
+}
+
+.rc-table tr.matched:nth-child(even) {
+    background: #1d2635;
+}
+
+/* =========================
+   Changed rows
+   ========================= */
+
+.rc-table tr.changed {
+    background: #48232e;
+}
+
+.rc-table tr.changed td {
+    color: var(--rc-red);
+}
+
+.rc-table tr.changed td:first-child {
+    box-shadow: inset 3px 0 #f2495c;
+}
+
+/* =========================
+   Missing rows
+   ========================= */
+
+.rc-table tr.missing {
+    background: #3e3420;
+}
+
+.rc-table tr.missing td {
+    color: var(--rc-yellow);
+}
+
+.rc-table tr.missing td:first-child {
+    box-shadow: inset 3px 0 #e0b34f;
+}
+
+.rc-table tbody tr:hover {
+    filter: brightness(1.18);
+}
+
+/* =========================
+   Empty state
+   ========================= */
+
+.rc-empty {
+    padding: 20px;
+    color: #91a4be;
+    text-align: center;
+    font-size: 13px;
+}
